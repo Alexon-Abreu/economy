@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T01:44:03.983647Z",
-  "w5000_close": 73395.22,
+  "generated_at": "2026-12-24T01:52:56.901054Z",
+  "w5000_close": 73068.04,
   "billions_per_point": 1.05,
-  "market_cap_billion": 77064.98,
-  "gdp_billion_saar": 33056.2,
-  "buffett_ratio": 2.3313,
+  "market_cap_billion": 76721.44,
+  "gdp_billion_saar": 33067.81,
+  "buffett_ratio": 2.3201,
   "source_ticker": "^W5000"
 }
